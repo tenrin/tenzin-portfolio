@@ -479,7 +479,7 @@ export default function Home() {
           <div className="max-w-2xl w-full text-center">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">Contact Me</h2>
             <p className="text-lg text-gray-600 mb-8">
-              I'm always open to discussing new projects, creative ideas, or opportunities 
+              I&apos;m always open to discussing new projects, creative ideas, or opportunities 
               to be part of your vision. Feel free to reach out!
             </p>
             
