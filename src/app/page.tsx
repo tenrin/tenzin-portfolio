@@ -39,7 +39,7 @@ export default function Home() {
             {/* Replace logo with your avatar */}
             <div className="w-8 h-8 rounded-full overflow-hidden">
               <img 
-                src="/images/tenzin.png" 
+                src="/images/Tenzin.png" 
                 alt="Tenzin" 
                 className="w-full h-full object-cover"
               />
@@ -65,7 +65,7 @@ export default function Home() {
               <div className="w-full max-w-md">
                 <div className="aspect-[4/3] w-full overflow-hidden rounded-2xl shadow-xl">
                   <img 
-                    src="/images/tenzin.png" 
+                    src="/images/Tenzin.png" 
                     alt="Tenzin Rinchen"
                     className="h-full w-full object-cover"
                   />
