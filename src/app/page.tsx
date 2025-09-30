@@ -75,11 +75,11 @@ export default function Home() {
 
             {/* Right Side - Your Text */}
             <div className="w-full lg:w-1/2 text-center lg:text-left">
-              <h1 className="text-4xl lg:text-5xl xl:text-6xl font-black tracking-tighter text-gray-900 mb-6">
-                Hi, I'm Tenzin, a{" "}
-                <span className="text-blue-600">Machine Learning Engineer</span>{" "}
-                passionate about turning data into intelligence.
-              </h1>
+<h1 className="text-4xl lg:text-5xl xl:text-6xl font-black tracking-tighter text-gray-900 mb-6">
+  Hi, I&apos;m Tenzin, a{" "}
+  <span className="text-blue-600">Machine Learning Engineer</span>{" "}
+  passionate about turning data into intelligence.
+</h1>
               
               <p className="text-lg text-gray-600 mb-8 max-w-xl leading-relaxed">
                 With expertise in NLP and Computer Vision, I specialize in building 
@@ -116,7 +116,7 @@ export default function Home() {
                 and drive business growth.
               </p>
               <p>
-                With hands-on experience in NLP, Computer Vision, and scalable ML systems, I've honed 
+                With hands-on experience in NLP, Computer Vision, and scalable ML systems, I&apos;ve honed 
                 my skills in various programming languages, agile methodologies, and cross-functional 
                 team collaboration. My career is marked by a commitment to continuous learning and 
                 staying at the forefront of AI advancements.

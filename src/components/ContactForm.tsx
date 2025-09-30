@@ -28,8 +28,8 @@ export default function ContactForm() {
       
       setSubmitMessage("✅ Message sent successfully! I'll get back to you soon.")
       setFormData({ name: "", email: "", message: "" })
-    } catch (error) {
-      setSubmitMessage("❌ Something went wrong. Please try again.")
+    } catch { 
+           setSubmitMessage("❌ Something went wrong. Please try again.")
     } finally {
       setIsSubmitting(false)
     }
